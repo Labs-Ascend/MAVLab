@@ -1,0 +1,533 @@
+{
+  "collected_at": "2026-12-13T06:06:44Z",
+  "sources": {
+    "github_mirror": {
+      "meta": {
+        "created_at": "2026-06-03T18:10:38Z",
+        "forks": 0,
+        "full_name": "Ambrosemweu/MAVLab",
+        "html_url": "https://github.com/Ambrosemweu/MAVLab",
+        "open_issues": 0,
+        "pushed_at": "2026-11-27T16:57:31Z",
+        "size_kb": 131522,
+        "stars": 0,
+        "watchers": 0
+      },
+      "releases": [],
+      "repo": "Ambrosemweu/MAVLab",
+      "summary": {
+        "per_release": [],
+        "totals": {
+          "AAB": 0,
+          "APK": 0,
+          "other": 0,
+          "total": 0
+        }
+      }
+    },
+    "github_org": {
+      "meta": {
+        "created_at": "2026-06-17T11:14:19Z",
+        "forks": 1,
+        "full_name": "Labs-Ascend/MAVLab",
+        "html_url": "https://github.com/Labs-Ascend/MAVLab",
+        "open_issues": 4,
+        "pushed_at": "2026-11-27T16:57:22Z",
+        "size_kb": 135485,
+        "stars": 6,
+        "watchers": 6
+      },
+      "releases": [
+        {
+          "assets": [
+            {
+              "content_type": "application/octet-stream",
+              "download_count": 8,
+              "kind": "AAB",
+              "name": "MAVLab-v1.6.2.aab",
+              "size_bytes": 35717573
+            },
+            {
+              "content_type": "application/vnd.android.package-archive",
+              "download_count": 62,
+              "kind": "APK",
+              "name": "MAVLab-v1.6.2.apk",
+              "size_bytes": 52316494
+            }
+          ],
+          "draft": false,
+          "html_url": "https://github.com/Labs-Ascend/MAVLab/releases/tag/v1.6.2",
+          "name": "MAVLab v1.6.2",
+          "prerelease": false,
+          "published_at": "2026-11-27T16:54:44Z",
+          "tag": "v1.6.2"
+        },
+        {
+          "assets": [
+            {
+              "content_type": "application/octet-stream",
+              "download_count": 12,
+              "kind": "AAB",
+              "name": "MAVLab-v1.6.1.aab",
+              "size_bytes": 34580368
+            },
+            {
+              "content_type": "application/vnd.android.package-archive",
+              "download_count": 43,
+              "kind": "APK",
+              "name": "MAVLab-v1.6.1.apk",
+              "size_bytes": 47356726
+            }
+          ],
+          "draft": false,
+          "html_url": "https://github.com/Labs-Ascend/MAVLab/releases/tag/v1.6.1",
+          "name": "MAVLab v1.6.1",
+          "prerelease": false,
+          "published_at": "2026-11-07T18:08:44Z",
+          "tag": "v1.6.1"
+        },
+        {
+          "assets": [
+            {
+              "content_type": "application/octet-stream",
+              "download_count": 8,
+              "kind": "AAB",
+              "name": "MAVLab-v1.6.0.aab",
+              "size_bytes": 33498584
+            },
+            {
+              "content_type": "application/vnd.android.package-archive",
+              "download_count": 43,
+              "kind": "APK",
+              "name": "MAVLab-v1.6.0.apk",
+              "size_bytes": 53519431
+            }
+          ],
+          "draft": false,
+          "html_url": "https://github.com/Labs-Ascend/MAVLab/releases/tag/v1.6.0",
+          "name": "MAVLab v1.6.0",
+          "prerelease": false,
+          "published_at": "2026-10-11T22:53:48Z",
+          "tag": "v1.6.0"
+        },
+        {
+          "assets": [
+            {
+              "content_type": "application/octet-stream",
+              "download_count": 1,
+              "kind": "AAB",
+              "name": "MAVLab-v1.5.3.aab",
+              "size_bytes": 33289384
+            },
+            {
+              "content_type": "application/vnd.android.package-archive",
+              "download_count": 29,
+              "kind": "APK",
+              "name": "MAVLab-v1.5.3.apk",
+              "size_bytes": 53191020
+            }
+          ],
+          "draft": false,
+          "html_url": "https://github.com/Labs-Ascend/MAVLab/releases/tag/v1.5.3",
+          "name": "MAVLab v1.5.3",
+          "prerelease": false,
+          "published_at": "2026-09-01T14:35:21Z",
+          "tag": "v1.5.3"
+        },
+        {
+          "assets": [
+            {
+              "content_type": "application/octet-stream",
+              "download_count": 2,
+              "kind": "AAB",
+              "name": "MAVLab-v1.5.2.aab",
+              "size_bytes": 33279900
+            },
+            {
+              "content_type": "application/vnd.android.package-archive",
+              "download_count": 22,
+              "kind": "APK",
+              "name": "MAVLab-v1.5.2.apk",
+              "size_bytes": 53172784
+            }
+          ],
+          "draft": false,
+          "html_url": "https://github.com/Labs-Ascend/MAVLab/releases/tag/v1.5.2",
+          "name": "MAVLab v1.5.2",
+          "prerelease": false,
+          "published_at": "2026-07-28T11:48:48Z",
+          "tag": "v1.5.2"
+        },
+        {
+          "assets": [
+            {
+              "content_type": "application/octet-stream",
+              "download_count": 2,
+              "kind": "AAB",
+              "name": "MAVLab-v1.5.1.aab",
+              "size_bytes": 33250865
+            },
+            {
+              "content_type": "application/vnd.android.package-archive",
+              "download_count": 10,
+              "kind": "APK",
+              "name": "MAVLab-v1.5.1.apk",
+              "size_bytes": 53123632
+            }
+          ],
+          "draft": false,
+          "html_url": "https://github.com/Labs-Ascend/MAVLab/releases/tag/v1.5.1",
+          "name": "MAVLab v1.5.1",
+          "prerelease": false,
+          "published_at": "2026-07-16T15:20:32Z",
+          "tag": "v1.5.1"
+        },
+        {
+          "assets": [
+            {
+              "content_type": "application/octet-stream",
+              "download_count": 3,
+              "kind": "AAB",
+              "name": "MAVLab-v1.5.0.aab",
+              "size_bytes": 33204108
+            },
+            {
+              "content_type": "application/vnd.android.package-archive",
+              "download_count": 13,
+              "kind": "APK",
+              "name": "MAVLab-v1.5.0.apk",
+              "size_bytes": 53058472
+            }
+          ],
+          "draft": false,
+          "html_url": "https://github.com/Labs-Ascend/MAVLab/releases/tag/v1.5.0",
+          "name": "MAVLab v1.5.0",
+          "prerelease": false,
+          "published_at": "2026-06-19T18:08:16Z",
+          "tag": "v1.5.0"
+        }
+      ],
+      "repo": "Labs-Ascend/MAVLab",
+      "summary": {
+        "per_release": [
+          {
+            "AAB": 8,
+            "APK": 62,
+            "other": 0,
+            "published_at": "2026-11-27T16:54:44Z",
+            "tag": "v1.6.2",
+            "total": 70
+          },
+          {
+            "AAB": 12,
+            "APK": 43,
+            "other": 0,
+            "published_at": "2026-11-07T18:08:44Z",
+            "tag": "v1.6.1",
+            "total": 55
+          },
+          {
+            "AAB": 8,
+            "APK": 43,
+            "other": 0,
+            "published_at": "2026-10-11T22:53:48Z",
+            "tag": "v1.6.0",
+            "total": 51
+          },
+          {
+            "AAB": 1,
+            "APK": 29,
+            "other": 0,
+            "published_at": "2026-09-01T14:35:21Z",
+            "tag": "v1.5.3",
+            "total": 30
+          },
+          {
+            "AAB": 2,
+            "APK": 22,
+            "other": 0,
+            "published_at": "2026-07-28T11:48:48Z",
+            "tag": "v1.5.2",
+            "total": 24
+          },
+          {
+            "AAB": 2,
+            "APK": 10,
+            "other": 0,
+            "published_at": "2026-07-16T15:20:32Z",
+            "tag": "v1.5.1",
+            "total": 12
+          },
+          {
+            "AAB": 3,
+            "APK": 13,
+            "other": 0,
+            "published_at": "2026-06-19T18:08:16Z",
+            "tag": "v1.5.0",
+            "total": 16
+          }
+        ],
+        "totals": {
+          "AAB": 36,
+          "APK": 222,
+          "other": 0,
+          "total": 258
+        }
+      },
+      "traffic": {
+        "available": true,
+        "clones_daily": [
+          {
+            "count": 4,
+            "date": "2026-11-28",
+            "uniques": 3
+          },
+          {
+            "count": 94,
+            "date": "2026-11-29",
+            "uniques": 36
+          },
+          {
+            "count": 7,
+            "date": "2026-11-30",
+            "uniques": 5
+          },
+          {
+            "count": 3,
+            "date": "2026-12-01",
+            "uniques": 3
+          },
+          {
+            "count": 1,
+            "date": "2026-12-02",
+            "uniques": 1
+          },
+          {
+            "count": 2,
+            "date": "2026-12-03",
+            "uniques": 2
+          },
+          {
+            "count": 2,
+            "date": "2026-12-04",
+            "uniques": 2
+          },
+          {
+            "count": 2,
+            "date": "2026-12-05",
+            "uniques": 2
+          },
+          {
+            "count": 3,
+            "date": "2026-12-06",
+            "uniques": 1
+          },
+          {
+            "count": 2,
+            "date": "2026-12-07",
+            "uniques": 1
+          },
+          {
+            "count": 2,
+            "date": "2026-12-08",
+            "uniques": 1
+          },
+          {
+            "count": 0,
+            "date": "2026-12-09",
+            "uniques": 0
+          },
+          {
+            "count": 0,
+            "date": "2026-12-10",
+            "uniques": 0
+          },
+          {
+            "count": 0,
+            "date": "2026-12-11",
+            "uniques": 0
+          }
+        ],
+        "clones_total_14d": 122,
+        "clones_uniques_14d": 57,
+        "error": null,
+        "paths": [
+          {
+            "count": 73,
+            "path": "/Labs-Ascend/MAVLab",
+            "title": "Overview",
+            "uniques": 7
+          },
+          {
+            "count": 31,
+            "path": "/Labs-Ascend/MAVLab/releases",
+            "title": "/releases",
+            "uniques": 17
+          },
+          {
+            "count": 20,
+            "path": "/Labs-Ascend/MAVLab/releases/tag/v1.6.2",
+            "title": "/releases/tag/v1.6.2",
+            "uniques": 4
+          },
+          {
+            "count": 9,
+            "path": "/Labs-Ascend/MAVLab/releases/tag/v1.6.1",
+            "title": "/releases/tag/v1.6.1",
+            "uniques": 4
+          },
+          {
+            "count": 2,
+            "path": "/Labs-Ascend/MAVLab/blob/main/README.md",
+            "title": "/blob/main/README.md",
+            "uniques": 2
+          },
+          {
+            "count": 2,
+            "path": "/Labs-Ascend/MAVLab/releases/tag/v1.6.0",
+            "title": "/releases/tag/v1.6.0",
+            "uniques": 2
+          },
+          {
+            "count": 2,
+            "path": "/Labs-Ascend/MAVLab/compare/v1.6.1...main",
+            "title": "/compare/v1.6.1...main",
+            "uniques": 1
+          },
+          {
+            "count": 2,
+            "path": "/Labs-Ascend/MAVLab/pulls",
+            "title": "/pulls",
+            "uniques": 1
+          },
+          {
+            "count": 1,
+            "path": "/Labs-Ascend/MAVLab/blob/main/docs/v1_5_release_notes.md",
+            "title": "/blob/main/docs/v1_5_release_notes.md",
+            "uniques": 1
+          },
+          {
+            "count": 1,
+            "path": "/Labs-Ascend/MAVLab/blob/main/docs/v1_6_1_release_notes.md",
+            "title": "/blob/main/docs/v1_6_1_release_notes.md",
+            "uniques": 1
+          }
+        ],
+        "referrers": [
+          {
+            "count": 35,
+            "referrer": "discuss.px4.io",
+            "uniques": 1
+          },
+          {
+            "count": 11,
+            "referrer": "github.com",
+            "uniques": 2
+          },
+          {
+            "count": 2,
+            "referrer": "Google",
+            "uniques": 2
+          },
+          {
+            "count": 1,
+            "referrer": "discuss.ardupilot.org",
+            "uniques": 1
+          }
+        ],
+        "views_daily": [
+          {
+            "count": 15,
+            "date": "2026-11-28",
+            "uniques": 7
+          },
+          {
+            "count": 12,
+            "date": "2026-11-29",
+            "uniques": 3
+          },
+          {
+            "count": 12,
+            "date": "2026-11-30",
+            "uniques": 4
+          },
+          {
+            "count": 7,
+            "date": "2026-12-01",
+            "uniques": 5
+          },
+          {
+            "count": 3,
+            "date": "2026-12-02",
+            "uniques": 1
+          },
+          {
+            "count": 7,
+            "date": "2026-12-03",
+            "uniques": 2
+          },
+          {
+            "count": 13,
+            "date": "2026-12-04",
+            "uniques": 3
+          },
+          {
+            "count": 6,
+            "date": "2026-12-05",
+            "uniques": 3
+          },
+          {
+            "count": 6,
+            "date": "2026-12-06",
+            "uniques": 3
+          },
+          {
+            "count": 13,
+            "date": "2026-12-07",
+            "uniques": 4
+          },
+          {
+            "count": 9,
+            "date": "2026-12-08",
+            "uniques": 3
+          },
+          {
+            "count": 14,
+            "date": "2026-12-09",
+            "uniques": 4
+          },
+          {
+            "count": 15,
+            "date": "2026-12-10",
+            "uniques": 4
+          },
+          {
+            "count": 18,
+            "date": "2026-12-11",
+            "uniques": 9
+          }
+        ],
+        "views_total_14d": 150,
+        "views_uniques_14d": 30
+      }
+    },
+    "zenodo": {
+      "concept_doi": "10.5281/zenodo.21319693",
+      "created": "2026-07-12T08:59:35.793715+00:00",
+      "doi": "10.5281/zenodo.21319694",
+      "downloads": 32,
+      "files": [
+        {
+          "key": "MAVLab - Phone-First Drone Digital-Twin Simulator (2-column).pdf",
+          "size_bytes": 1136456
+        }
+      ],
+      "publication_date": "2026-06-30",
+      "record_id": 21319694,
+      "unique_downloads": 30,
+      "unique_views": 204,
+      "updated": "2026-07-12T08:59:36.170011+00:00",
+      "views": 214
+    }
+  }
+}

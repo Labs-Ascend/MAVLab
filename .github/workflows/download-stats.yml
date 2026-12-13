@@ -1,0 +1,53 @@
+name: Download Statistics
+
+# Daily snapshot of every MAVLab download channel. GitHub only retains
+# traffic (views/clones/referrers) for 14 days, so this schedule is what
+# makes a durable history possible. See docs/downloads/README.md.
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: download-statistics
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    if: github.repository == 'Labs-Ascend/MAVLab'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install charting dependency
+        run: python3 -m pip install "matplotlib>=3.8"
+      - name: Unit tests
+        run: python3 scripts/test_download_stats.py
+      # GH_TOKEN (the workflow token) can read public releases and usually
+      # traffic. If traffic comes back unavailable, add a MAVLAB_STATS_TOKEN
+      # secret: a fine-grained/repository token for an org member with
+      # administration (read) on Labs-Ascend/MAVLab. Collection of releases
+      # and Zenodo never depends on it.
+      - name: Collect download statistics
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MAVLAB_STATS_TOKEN: ${{ secrets.MAVLAB_STATS_TOKEN }}
+        run: python3 scripts/download_stats.py
+      - name: Regenerate charts and dashboard
+        run: python3 scripts/plot_download_stats.py
+      - name: Commit updated statistics
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/downloads
+          if git diff --cached --quiet; then
+            echo "No download-statistics changes today."
+            exit 0
+          fi
+          git commit -m "Record MAVLab download statistics ($(date -u +%F)) [skip ci]"
+          git push

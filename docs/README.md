@@ -37,6 +37,7 @@ Existing files such as [architecture.md](architecture.md), [protocol_guardrails.
 
 - [Operations home](operations/README.md)
 - [Release runbook](operations/release.md)
+- [Download tracking and dashboard](downloads/README.md) — every release, mirror, Zenodo and traffic signal, snapshotted daily
 - [v1.6.0 release disposition and readiness](operations/v1.6.0-readiness.md)
 - [v1.6.1 release notes](v1_6_1_release_notes.md)
 - [v1.6.0 release notes](v1_6_0_release_notes.md)
