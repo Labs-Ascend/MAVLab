@@ -28,9 +28,10 @@ add its source here and in `scripts/download_stats.py` before citing totals.
   snapshots; later snapshots win when GitHub revises a recent day.
 - `charts/*.png` / `*.svg` — generated charts; never edit by hand.
 - `index.html` — standalone dashboard with charts embedded (base64 PNG).
-- `stats-card-dark.svg` / `stats-card-light.svg` — animated stats card shown
-  in the root README hero via `<picture>` (ring to the 1,000-download goal,
-  key numbers, cumulative sparkline; CSS-animation only, reduced-motion aware).
+- `stats-card-dark.svg` / `stats-card-light.svg` — animated stats card SVGs
+  (ring to the 1,000-download goal, key numbers, cumulative sparkline;
+  CSS-animation only, reduced-motion aware). Generator retained; not
+  currently placed in the root README.
 
 ## Run it manually
 

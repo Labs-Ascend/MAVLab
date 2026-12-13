@@ -6,11 +6,6 @@ MAVLab is an on-device quadcopter simulator for Android. Fly with phone tilt or 
 
 The release uses the permanent signing identity introduced in v1.6.1. Export important data before migrating from older debug installations; see [upgrade guidance](docs/user/upgrading.md).
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/downloads/stats-card-dark.svg">
-  <img alt="MAVLab download statistics" src="docs/downloads/stats-card-light.svg">
-</picture>
-
 ## Start here
 
 - [Install MAVLab](docs/setup_guide.md)

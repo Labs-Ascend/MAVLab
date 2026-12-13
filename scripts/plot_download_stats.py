@@ -350,7 +350,7 @@ STATS_THEMES = {
 
 
 def stats_card_svg(totals, rows, velocity_text, theme="dark"):
-    """Animated SVG stats card (concept D) for the root README hero.
+    """Animated SVG stats card (concept D).
 
     Self-contained SVG: CSS keyframe animations (ring sweep, count-up,
     sparkline draw) run when GitHub renders it as an <img>; no JavaScript.
