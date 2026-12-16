@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-16T02:21:13Z",
+  "collected_at": "2026-12-16T17:15:43Z",
   "sources": {
     "github_mirror": {
       "meta": {
@@ -32,10 +32,10 @@
         "full_name": "Labs-Ascend/MAVLab",
         "html_url": "https://github.com/Labs-Ascend/MAVLab",
         "open_issues": 4,
-        "pushed_at": "2026-12-15T01:47:49Z",
-        "size_kb": 137644,
-        "stars": 6,
-        "watchers": 6
+        "pushed_at": "2026-12-16T02:21:18Z",
+        "size_kb": 138583,
+        "stars": 7,
+        "watchers": 7
       },
       "releases": [
         {
@@ -49,7 +49,7 @@
             },
             {
               "content_type": "application/vnd.android.package-archive",
-              "download_count": 66,
+              "download_count": 70,
               "kind": "APK",
               "name": "MAVLab-v1.6.2.apk",
               "size_bytes": 52316494
@@ -212,11 +212,11 @@
         "per_release": [
           {
             "AAB": 9,
-            "APK": 66,
+            "APK": 70,
             "other": 0,
             "published_at": "2026-11-27T16:54:44Z",
             "tag": "v1.6.2",
-            "total": 75
+            "total": 79
           },
           {
             "AAB": 12,
@@ -269,9 +269,9 @@
         ],
         "totals": {
           "AAB": 38,
-          "APK": 226,
+          "APK": 230,
           "other": 0,
-          "total": 264
+          "total": 268
         }
       },
       "traffic": {
@@ -283,7 +283,7 @@
       "concept_doi": "10.5281/zenodo.21319693",
       "created": "2026-07-12T08:59:35.793715+00:00",
       "doi": "10.5281/zenodo.21319694",
-      "downloads": 35,
+      "downloads": 36,
       "files": [
         {
           "key": "MAVLab - Phone-First Drone Digital-Twin Simulator (2-column).pdf",
@@ -292,10 +292,10 @@
       ],
       "publication_date": "2026-06-30",
       "record_id": 21319694,
-      "unique_downloads": 33,
-      "unique_views": 210,
+      "unique_downloads": 34,
+      "unique_views": 211,
       "updated": "2026-07-12T08:59:36.170011+00:00",
-      "views": 220
+      "views": 221
     }
   }
 }
