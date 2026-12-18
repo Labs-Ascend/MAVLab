@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-17T13:08:05Z",
+  "collected_at": "2026-12-18T12:48:11Z",
   "sources": {
     "github_mirror": {
       "meta": {
@@ -32,8 +32,8 @@
         "full_name": "Labs-Ascend/MAVLab",
         "html_url": "https://github.com/Labs-Ascend/MAVLab",
         "open_issues": 4,
-        "pushed_at": "2026-12-16T17:15:51Z",
-        "size_kb": 139525,
+        "pushed_at": "2026-12-17T13:08:18Z",
+        "size_kb": 140465,
         "stars": 7,
         "watchers": 7
       },
@@ -49,7 +49,7 @@
             },
             {
               "content_type": "application/vnd.android.package-archive",
-              "download_count": 73,
+              "download_count": 74,
               "kind": "APK",
               "name": "MAVLab-v1.6.2.apk",
               "size_bytes": 52316494
@@ -212,11 +212,11 @@
         "per_release": [
           {
             "AAB": 9,
-            "APK": 73,
+            "APK": 74,
             "other": 0,
             "published_at": "2026-11-27T16:54:44Z",
             "tag": "v1.6.2",
-            "total": 82
+            "total": 83
           },
           {
             "AAB": 12,
@@ -269,9 +269,9 @@
         ],
         "totals": {
           "AAB": 38,
-          "APK": 233,
+          "APK": 234,
           "other": 0,
-          "total": 271
+          "total": 272
         }
       },
       "traffic": {
@@ -293,9 +293,9 @@
       "publication_date": "2026-06-30",
       "record_id": 21319694,
       "unique_downloads": 36,
-      "unique_views": 211,
+      "unique_views": 212,
       "updated": "2026-07-12T08:59:36.170011+00:00",
-      "views": 221
+      "views": 222
     }
   }
 }
