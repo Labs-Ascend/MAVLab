@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-20T12:19:25Z",
+  "collected_at": "2026-12-21T15:25:45Z",
   "sources": {
     "github_mirror": {
       "meta": {
@@ -32,8 +32,8 @@
         "full_name": "Labs-Ascend/MAVLab",
         "html_url": "https://github.com/Labs-Ascend/MAVLab",
         "open_issues": 4,
-        "pushed_at": "2026-12-19T12:11:06Z",
-        "size_kb": 142347,
+        "pushed_at": "2026-12-20T12:19:30Z",
+        "size_kb": 143276,
         "stars": 7,
         "watchers": 7
       },
@@ -42,14 +42,14 @@
           "assets": [
             {
               "content_type": "application/octet-stream",
-              "download_count": 9,
+              "download_count": 10,
               "kind": "AAB",
               "name": "MAVLab-v1.6.2.aab",
               "size_bytes": 35717573
             },
             {
               "content_type": "application/vnd.android.package-archive",
-              "download_count": 78,
+              "download_count": 86,
               "kind": "APK",
               "name": "MAVLab-v1.6.2.apk",
               "size_bytes": 52316494
@@ -211,12 +211,12 @@
       "summary": {
         "per_release": [
           {
-            "AAB": 9,
-            "APK": 78,
+            "AAB": 10,
+            "APK": 86,
             "other": 0,
             "published_at": "2026-11-27T16:54:44Z",
             "tag": "v1.6.2",
-            "total": 87
+            "total": 96
           },
           {
             "AAB": 12,
@@ -268,10 +268,10 @@
           }
         ],
         "totals": {
-          "AAB": 38,
-          "APK": 238,
+          "AAB": 39,
+          "APK": 246,
           "other": 0,
-          "total": 276
+          "total": 285
         }
       },
       "traffic": {
@@ -283,7 +283,7 @@
       "concept_doi": "10.5281/zenodo.21319693",
       "created": "2026-07-12T08:59:35.793715+00:00",
       "doi": "10.5281/zenodo.21319694",
-      "downloads": 40,
+      "downloads": 41,
       "files": [
         {
           "key": "MAVLab - Phone-First Drone Digital-Twin Simulator (2-column).pdf",
@@ -292,10 +292,10 @@
       ],
       "publication_date": "2026-06-30",
       "record_id": 21319694,
-      "unique_downloads": 38,
-      "unique_views": 217,
+      "unique_downloads": 39,
+      "unique_views": 218,
       "updated": "2026-07-12T08:59:36.170011+00:00",
-      "views": 227
+      "views": 228
     }
   }
 }
