@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-21T15:25:45Z",
+  "collected_at": "2026-12-22T14:03:39Z",
   "sources": {
     "github_mirror": {
       "meta": {
@@ -32,8 +32,8 @@
         "full_name": "Labs-Ascend/MAVLab",
         "html_url": "https://github.com/Labs-Ascend/MAVLab",
         "open_issues": 4,
-        "pushed_at": "2026-12-20T12:19:30Z",
-        "size_kb": 143276,
+        "pushed_at": "2026-12-21T15:26:02Z",
+        "size_kb": 144210,
         "stars": 7,
         "watchers": 7
       },
@@ -42,14 +42,14 @@
           "assets": [
             {
               "content_type": "application/octet-stream",
-              "download_count": 10,
+              "download_count": 11,
               "kind": "AAB",
               "name": "MAVLab-v1.6.2.aab",
               "size_bytes": 35717573
             },
             {
               "content_type": "application/vnd.android.package-archive",
-              "download_count": 86,
+              "download_count": 88,
               "kind": "APK",
               "name": "MAVLab-v1.6.2.apk",
               "size_bytes": 52316494
@@ -211,12 +211,12 @@
       "summary": {
         "per_release": [
           {
-            "AAB": 10,
-            "APK": 86,
+            "AAB": 11,
+            "APK": 88,
             "other": 0,
             "published_at": "2026-11-27T16:54:44Z",
             "tag": "v1.6.2",
-            "total": 96
+            "total": 99
           },
           {
             "AAB": 12,
@@ -268,10 +268,10 @@
           }
         ],
         "totals": {
-          "AAB": 39,
-          "APK": 246,
+          "AAB": 40,
+          "APK": 248,
           "other": 0,
-          "total": 285
+          "total": 288
         }
       },
       "traffic": {
@@ -293,9 +293,9 @@
       "publication_date": "2026-06-30",
       "record_id": 21319694,
       "unique_downloads": 39,
-      "unique_views": 218,
+      "unique_views": 219,
       "updated": "2026-07-12T08:59:36.170011+00:00",
-      "views": 228
+      "views": 229
     }
   }
 }

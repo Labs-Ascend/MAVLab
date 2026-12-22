@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="240" viewBox="0 0 880 240" role="img" aria-label="MAVLab downloads: 285 total">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="240" viewBox="0 0 880 240" role="img" aria-label="MAVLab downloads: 288 total">
 <title>MAVLab downloads</title>
 <style>
   text { font-family: "Segoe UI", system-ui, sans-serif; }
-  .ringfg { stroke-dasharray: 96.7 339.3; animation: sweep 0.6s ease-out; }
+  .ringfg { stroke-dasharray: 97.7 339.3; animation: sweep 0.6s ease-out; }
   @keyframes sweep { from { stroke-dasharray: 0 339.3; } }
   .sparkline { stroke-dasharray: 100; stroke-dashoffset: 100; animation: draw 0.75s ease-out .1s forwards; }
   @keyframes draw { to { stroke-dashoffset: 0; } }
@@ -32,25 +32,25 @@
 <circle class="ringfg" cx="118" cy="118" r="54" fill="none" stroke="url(#grad)" stroke-width="12" stroke-linecap="round"/>
 </g>
 <text class="count c0" x="118" y="122" text-anchor="middle" font-size="34" font-weight="800" fill="#1f2328">0</text>
-<text class="count c1" x="118" y="122" text-anchor="middle" font-size="34" font-weight="800" fill="#1f2328">57</text>
-<text class="count c2" x="118" y="122" text-anchor="middle" font-size="34" font-weight="800" fill="#1f2328">114</text>
-<text class="count c3" x="118" y="122" text-anchor="middle" font-size="34" font-weight="800" fill="#1f2328">171</text>
-<text class="count c4" x="118" y="122" text-anchor="middle" font-size="34" font-weight="800" fill="#1f2328">228</text>
-<text class="count c5" x="118" y="122" text-anchor="middle" font-size="34" font-weight="800" fill="#1f2328">285</text>
+<text class="count c1" x="118" y="122" text-anchor="middle" font-size="34" font-weight="800" fill="#1f2328">58</text>
+<text class="count c2" x="118" y="122" text-anchor="middle" font-size="34" font-weight="800" fill="#1f2328">115</text>
+<text class="count c3" x="118" y="122" text-anchor="middle" font-size="34" font-weight="800" fill="#1f2328">173</text>
+<text class="count c4" x="118" y="122" text-anchor="middle" font-size="34" font-weight="800" fill="#1f2328">230</text>
+<text class="count c5" x="118" y="122" text-anchor="middle" font-size="34" font-weight="800" fill="#1f2328">288</text>
 <text x="118" y="146" text-anchor="middle" font-size="13" fill="#59636e">of 1,000 goal</text>
 <line x1="205" y1="36" x2="205" y2="204" stroke="#d0d7de"/>
 <text x="238" y="52" font-size="20" font-weight="700" fill="#1f2328">MAVLab downloads</text>
-<text x="238" y="84" font-size="15" fill="#59636e">APK installs</text><text x="478" y="84" text-anchor="end" font-size="15" font-weight="700" fill="#1f2328">246</text>
-<text x="238" y="112" font-size="15" fill="#59636e">AAB bundles</text><text x="478" y="112" text-anchor="end" font-size="15" font-weight="700" fill="#1f2328">39</text>
+<text x="238" y="84" font-size="15" fill="#59636e">APK installs</text><text x="478" y="84" text-anchor="end" font-size="15" font-weight="700" fill="#1f2328">248</text>
+<text x="238" y="112" font-size="15" fill="#59636e">AAB bundles</text><text x="478" y="112" text-anchor="end" font-size="15" font-weight="700" fill="#1f2328">40</text>
 <text x="238" y="140" font-size="15" fill="#59636e">Paper downloads (Zenodo)</text><text x="478" y="140" text-anchor="end" font-size="15" font-weight="700" fill="#1f2328">41</text>
 <text x="238" y="168" font-size="15" fill="#59636e">Repo views · 14 days</text><text x="478" y="168" text-anchor="end" font-size="15" font-weight="700" fill="#1f2328">—</text>
-<text x="238" y="196" font-size="15" fill="#59636e">Latest release velocity</text><text x="478" y="196" text-anchor="end" font-size="15" font-weight="700" fill="#1f2328">4.00/day</text>
+<text x="238" y="196" font-size="15" fill="#59636e">Latest release velocity</text><text x="478" y="196" text-anchor="end" font-size="15" font-weight="700" fill="#1f2328">3.96/day</text>
 <line x1="500" y1="36" x2="500" y2="204" stroke="#d0d7de"/>
 <text x="522" y="52" font-size="13" font-weight="600" fill="#59636e">Cumulative by release</text>
-<polygon class="sparkarea" points="520.0,188 520.0,181.5 574.2,176.6 628.3,166.8 682.5,154.6 736.7,133.5 790.8,111.1 845.0,72.0 845.0,188" fill="#0f766e"/>
-<polyline class="sparkline" pathLength="100" points="520.0,181.5 574.2,176.6 628.3,166.8 682.5,154.6 736.7,133.5 790.8,111.1 845.0,72.0" fill="none" stroke="#0f766e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon class="sparkarea" points="520.0,188 520.0,181.6 574.2,176.7 628.3,167.1 682.5,155.0 736.7,134.0 790.8,111.9 845.0,72.0 845.0,188" fill="#0f766e"/>
+<polyline class="sparkline" pathLength="100" points="520.0,181.6 574.2,176.7 628.3,167.1 682.5,155.0 736.7,134.0 790.8,111.9 845.0,72.0" fill="none" stroke="#0f766e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
 <circle class="sparkdot" cx="845.0" cy="72.0" r="4.5" fill="#0f766e"/>
-<text x="841.0" y="60.0" text-anchor="end" font-size="14" font-weight="700" fill="#1f2328">285</text>
+<text x="841.0" y="60.0" text-anchor="end" font-size="14" font-weight="700" fill="#1f2328">288</text>
 <text x="520" y="212" font-size="12" fill="#59636e">v1.5.0</text>
 <text x="845" y="212" text-anchor="end" font-size="12" fill="#59636e">v1.6.2</text>
 </svg>
