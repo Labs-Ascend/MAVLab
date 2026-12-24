@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-23T13:51:37Z",
+  "collected_at": "2026-12-24T13:55:00Z",
   "sources": {
     "github_mirror": {
       "meta": {
@@ -32,8 +32,8 @@
         "full_name": "Labs-Ascend/MAVLab",
         "html_url": "https://github.com/Labs-Ascend/MAVLab",
         "open_issues": 4,
-        "pushed_at": "2026-12-22T14:03:49Z",
-        "size_kb": 145149,
+        "pushed_at": "2026-12-23T13:51:46Z",
+        "size_kb": 146089,
         "stars": 7,
         "watchers": 7
       },
@@ -49,7 +49,7 @@
             },
             {
               "content_type": "application/vnd.android.package-archive",
-              "download_count": 89,
+              "download_count": 92,
               "kind": "APK",
               "name": "MAVLab-v1.6.2.apk",
               "size_bytes": 52316494
@@ -212,11 +212,11 @@
         "per_release": [
           {
             "AAB": 11,
-            "APK": 89,
+            "APK": 92,
             "other": 0,
             "published_at": "2026-11-27T16:54:44Z",
             "tag": "v1.6.2",
-            "total": 100
+            "total": 103
           },
           {
             "AAB": 12,
@@ -269,9 +269,9 @@
         ],
         "totals": {
           "AAB": 40,
-          "APK": 249,
+          "APK": 252,
           "other": 0,
-          "total": 289
+          "total": 292
         }
       },
       "traffic": {
@@ -283,7 +283,7 @@
       "concept_doi": "10.5281/zenodo.21319693",
       "created": "2026-07-12T08:59:35.793715+00:00",
       "doi": "10.5281/zenodo.21319694",
-      "downloads": 41,
+      "downloads": 43,
       "files": [
         {
           "key": "MAVLab - Phone-First Drone Digital-Twin Simulator (2-column).pdf",
@@ -292,7 +292,7 @@
       ],
       "publication_date": "2026-06-30",
       "record_id": 21319694,
-      "unique_downloads": 39,
+      "unique_downloads": 41,
       "unique_views": 222,
       "updated": "2026-07-12T08:59:36.170011+00:00",
       "views": 232
