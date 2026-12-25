@@ -44,7 +44,7 @@
 <text x="238" y="112" font-size="15" fill="#7d8590">AAB bundles</text><text x="478" y="112" text-anchor="end" font-size="15" font-weight="700" fill="#e6edf3">40</text>
 <text x="238" y="140" font-size="15" fill="#7d8590">Paper downloads (Zenodo)</text><text x="478" y="140" text-anchor="end" font-size="15" font-weight="700" fill="#e6edf3">43</text>
 <text x="238" y="168" font-size="15" fill="#7d8590">Repo views · 14 days</text><text x="478" y="168" text-anchor="end" font-size="15" font-weight="700" fill="#e6edf3">—</text>
-<text x="238" y="196" font-size="15" fill="#7d8590">Latest release velocity</text><text x="478" y="196" text-anchor="end" font-size="15" font-weight="700" fill="#e6edf3">3.81/day</text>
+<text x="238" y="196" font-size="15" fill="#7d8590">Latest release velocity</text><text x="478" y="196" text-anchor="end" font-size="15" font-weight="700" fill="#e6edf3">3.68/day</text>
 <line x1="500" y1="36" x2="500" y2="204" stroke="#30363d"/>
 <text x="522" y="52" font-size="13" font-weight="600" fill="#7d8590">Cumulative by release</text>
 <polygon class="sparkarea" points="520.0,188 520.0,181.6 574.2,176.9 628.3,167.3 682.5,155.4 736.7,134.8 790.8,112.9 845.0,72.0 845.0,188" fill="#2dd4bf"/>

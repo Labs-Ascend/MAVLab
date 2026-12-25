@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-24T13:55:00Z",
+  "collected_at": "2026-12-25T13:49:22Z",
   "sources": {
     "github_mirror": {
       "meta": {
@@ -32,8 +32,8 @@
         "full_name": "Labs-Ascend/MAVLab",
         "html_url": "https://github.com/Labs-Ascend/MAVLab",
         "open_issues": 4,
-        "pushed_at": "2026-12-23T13:51:46Z",
-        "size_kb": 146089,
+        "pushed_at": "2026-12-24T13:55:07Z",
+        "size_kb": 147020,
         "stars": 7,
         "watchers": 7
       },
@@ -293,9 +293,9 @@
       "publication_date": "2026-06-30",
       "record_id": 21319694,
       "unique_downloads": 41,
-      "unique_views": 222,
+      "unique_views": 224,
       "updated": "2026-07-12T08:59:36.170011+00:00",
-      "views": 232
+      "views": 234
     }
   }
 }
