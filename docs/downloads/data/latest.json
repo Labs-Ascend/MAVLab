@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-26T13:06:08Z",
+  "collected_at": "2026-12-27T13:19:59Z",
   "sources": {
     "github_mirror": {
       "meta": {
@@ -32,8 +32,8 @@
         "full_name": "Labs-Ascend/MAVLab",
         "html_url": "https://github.com/Labs-Ascend/MAVLab",
         "open_issues": 4,
-        "pushed_at": "2026-12-25T13:49:28Z",
-        "size_kb": 147375,
+        "pushed_at": "2026-12-26T13:06:14Z",
+        "size_kb": 147700,
         "stars": 7,
         "watchers": 7
       },
@@ -49,7 +49,7 @@
             },
             {
               "content_type": "application/vnd.android.package-archive",
-              "download_count": 92,
+              "download_count": 94,
               "kind": "APK",
               "name": "MAVLab-v1.6.2.apk",
               "size_bytes": 52316494
@@ -90,14 +90,14 @@
           "assets": [
             {
               "content_type": "application/octet-stream",
-              "download_count": 9,
+              "download_count": 10,
               "kind": "AAB",
               "name": "MAVLab-v1.6.0.aab",
               "size_bytes": 33498584
             },
             {
               "content_type": "application/vnd.android.package-archive",
-              "download_count": 43,
+              "download_count": 44,
               "kind": "APK",
               "name": "MAVLab-v1.6.0.apk",
               "size_bytes": 53519431
@@ -212,11 +212,11 @@
         "per_release": [
           {
             "AAB": 11,
-            "APK": 92,
+            "APK": 94,
             "other": 0,
             "published_at": "2026-11-27T16:54:44Z",
             "tag": "v1.6.2",
-            "total": 103
+            "total": 105
           },
           {
             "AAB": 12,
@@ -227,12 +227,12 @@
             "total": 55
           },
           {
-            "AAB": 9,
-            "APK": 43,
+            "AAB": 10,
+            "APK": 44,
             "other": 0,
             "published_at": "2026-10-11T22:53:48Z",
             "tag": "v1.6.0",
-            "total": 52
+            "total": 54
           },
           {
             "AAB": 1,
@@ -268,10 +268,10 @@
           }
         ],
         "totals": {
-          "AAB": 40,
-          "APK": 252,
+          "AAB": 41,
+          "APK": 255,
           "other": 0,
-          "total": 292
+          "total": 296
         }
       },
       "traffic": {
@@ -283,7 +283,7 @@
       "concept_doi": "10.5281/zenodo.21319693",
       "created": "2026-07-12T08:59:35.793715+00:00",
       "doi": "10.5281/zenodo.21319694",
-      "downloads": 45,
+      "downloads": 47,
       "files": [
         {
           "key": "MAVLab - Phone-First Drone Digital-Twin Simulator (2-column).pdf",
@@ -292,7 +292,7 @@
       ],
       "publication_date": "2026-06-30",
       "record_id": 21319694,
-      "unique_downloads": 43,
+      "unique_downloads": 45,
       "unique_views": 224,
       "updated": "2026-07-12T08:59:36.170011+00:00",
       "views": 234
