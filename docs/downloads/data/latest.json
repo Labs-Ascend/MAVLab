@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-31T14:34:14Z",
+  "collected_at": "2027-01-01T14:59:10Z",
   "sources": {
     "github_mirror": {
       "meta": {
@@ -32,8 +32,8 @@
         "full_name": "Labs-Ascend/MAVLab",
         "html_url": "https://github.com/Labs-Ascend/MAVLab",
         "open_issues": 4,
-        "pushed_at": "2026-12-30T14:21:49Z",
-        "size_kb": 151436,
+        "pushed_at": "2026-12-31T14:34:22Z",
+        "size_kb": 152376,
         "stars": 7,
         "watchers": 7
       },
@@ -283,7 +283,7 @@
       "concept_doi": "10.5281/zenodo.21319693",
       "created": "2026-07-12T08:59:35.793715+00:00",
       "doi": "10.5281/zenodo.21319694",
-      "downloads": 49,
+      "downloads": 50,
       "files": [
         {
           "key": "MAVLab - Phone-First Drone Digital-Twin Simulator (2-column).pdf",
@@ -292,10 +292,10 @@
       ],
       "publication_date": "2026-06-30",
       "record_id": 21319694,
-      "unique_downloads": 47,
-      "unique_views": 226,
+      "unique_downloads": 48,
+      "unique_views": 232,
       "updated": "2026-07-12T08:59:36.170011+00:00",
-      "views": 236
+      "views": 242
     }
   }
 }
